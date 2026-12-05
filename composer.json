@@ -1,7 +1,7 @@
 {
   "name": "wexample/symfony-api-ds",
   "description": "Design-system screens for symfony-api: a person's api tokens, listed with their last use, issued with their secret shown once, revoked",
-  "version": "2.0.22",
+  "version": "2.0.23",
   "type": "library",
   "license": "MIT",
   "autoload": {
@@ -16,7 +16,7 @@
     "wexample/symfony-design-system": ">=54.0.0",
     "wexample/symfony-helpers": ">=19.3.0",
     "wexample/symfony-loader": ">=30.0.0",
-    "wexample/symfony-forms": ">=19.0.0"
+    "wexample/symfony-forms": ">=20.0.0"
   },
   "repositories": [
     {
