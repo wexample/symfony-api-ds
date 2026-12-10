@@ -1,6 +1,6 @@
 # symfony-api-ds
 
-Version: 2.0.33
+Version: 2.0.34
 
 Design-system screens for symfony-api: a person's api tokens, listed with their last use, issued with their secret shown once, revoked
 
