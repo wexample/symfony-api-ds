@@ -3,6 +3,7 @@
 namespace Wexample\SymfonyApiDs\Form;
 
 use Symfony\Component\Form\FormBuilderInterface;
+use Symfony\Component\Validator\Constraints\Length;
 use Wexample\SymfonyForms\Form\AbstractForm;
 use Wexample\SymfonyForms\Form\Type\DateInputType;
 use Wexample\SymfonyForms\Form\Type\TextInputType;
@@ -28,6 +29,8 @@ class UserTokenIssueForm extends AbstractForm
                 self::FIELD_OPTION_NAME_LABEL => true,
                 self::FIELD_OPTION_NAME_REQUIRED => true,
                 self::FIELD_OPTION_NAME_MAPPED => false,
+                // What the column of a token's label holds.
+                'constraints' => [new Length(max: 255)],
             ])
             ->add(self::FIELD_EXPIRATION, DateInputType::class, [
                 self::FIELD_OPTION_NAME_LABEL => true,
