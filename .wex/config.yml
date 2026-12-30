@@ -4,4 +4,5 @@ global:
   type: php-package
   version: 3.0.1
 wex:
-  version: 6.0.183
+  version: 6.0.192
+  migration: 1
