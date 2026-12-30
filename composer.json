@@ -1,7 +1,7 @@
 {
   "name": "wexample/symfony-api-ds",
   "description": "Design-system screens for symfony-api: a person's api tokens, listed with their last use, issued with their secret shown once, revoked",
-  "version": "3.0.1",
+  "version": "3.0.2",
   "type": "library",
   "license": "MIT",
   "autoload": {
